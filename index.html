@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Churja! 🐾</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+
+    <!-- STAGE 1: THE WARM WELCOME -->
+    <div id="stage1" class="card active">
+        <div class="cat-graphic animate-bounce">🐱🎤</div>
+        <h1>Happy Birthday, Urja! ❤️</h1>
+        <p>Or should I say... <strong>Churja</strong>? 🤭</p>
+        <p class="sweet-text">To the girl with the voice of an angel, a heart that loves cats, and an endless stomach for Chinese food. I made this little corner of the internet just for you!</p>
+        <button onclick="nextStage(1, 2)">Let's Play Baby 🐾</button>
+    </div>
+
+    <!-- STAGE 2: TRIVIA PART 1 (WHERE) -->
+    <div id="stage2" class="card">
+        <span class="badge">Level 1: The Origin Story</span>
+        <div class="cat-graphic">🧐🐾</div>
+        <h2>Where did our paths first cross?</h2>
+        <p>Prove your memory, Churja! Where did we talk for the very first time?</p>
+        
+        <div class="quiz-stack">
+            <button class="quiz-opt" onclick="wrongAnswer(this, 'quizError1')">At a cat cafe 🐈</button>
+            <button class="quiz-opt" onclick="correctAnswer(2, 3, 'quizError1')">OmeTV 📺✨</button>
+            <button class="quiz-opt" onclick="wrongAnswer(this, 'quizError1')">In a Chinese restaurant line 🥢</button>
+        </div>
+        <p id="quizError1" class="error-msg"></p>
+    </div>
+
+    <!-- STAGE 3: TRIVIA PART 2 (WHEN - ON HOLD) -->
+    <div id="stage3" class="card">
+        <span class="badge">Level 2: The Timeline Glitch</span>
+        <div class="cat-graphic">⏳🙀</div>
+        <h2>When did we meet?</h2>
+        <p>A highly secure encryption algorithm has locked this specific question for cosmic safety layout reasons... (Definitely not because someone forgot the exact date, nope, totally classified!) 😉</p>
+        
+        <div class="quiz-stack">
+            <button class="quiz-opt" onclick="correctAnswer(3, 4, 'quizError2')">[🔓 Click to bypass this glitchy question] 🐾</button>
+        </div>
+        <p id="quizError2" class="error-msg"></p>
+    </div>
+
+    <!-- STAGE 4: THE MOMO MONSTER MINI-GAME -->
+    <div id="stage4" class="card">
+        <span class="badge">Level 3: Feed the Churja</span>
+        <div class="cat-graphic" id="momoCat">😾</div>
+        <h2>The Chinese Food Tax!</h2>
+        <p class="sweet-text">This hungry birthday cat won't let you see your gifts until you feed it some steaming hot momos!</p>
+        <p class="counter-text">Momos Fed: <span id="momoCount">0</span> / 5</p>
+        
+        <button id="momoBtn" onclick="feedMomo()">Give Momo 🥟</button>
+    </div>
+
+    <!-- STAGE 5: THE FLIRTY TRICK -->
+    <div id="stage5" class="card">
+        <div class="cat-graphic">😽💕</div>
+        <h2>The Ultimate Question...</h2>
+        <p class="sweet-text">You are cute, you sing beautifully, and you love me. Will you be my bestfriend forever and let me buy you momos for life?</p>
+        <p class="hint-text animate-pulse">💡 Hint: If you don't agree, feel free to try clicking the "NO" button! 😜</p>
+        
+        <div class="split-buttons">
+            <button id="yesBtn" onclick="acceptProposal()">YES! 😍</button>
+            <button id="noBtn">NO 😜</button>
+        </div>
+    </div>
+
+    <!-- STAGE 6: THE GRAND FINALE -->
+    <div id="stage6" class="card">
+        <div class="cat-graphic animate-pulse">😻🎁</div>
+        <h1>You Unlocked Everything!</h1>
+        
+        <p>Tap below to claim your surprise birthday gift directly!</p>
+        <a id="giftDirectLink" href="#" target="_blank" class="gift-button">Claim Your Surprise Gift ✨</a>
+
+        <div class="letter-box">
+            <h3>A Special Note For My Favorite Person ❤️</h3>
+            <p id="finalNoteText">
+                [Your heartfelt birthday note content goes right here! Tell me what you want to say to her later and we will drop it in here.]
+            </p>
+        </div>
+        
+        <p class="footer-note">Happy Birthday, Churja! I love you so much. 🐾</p>
+    </div>
+
+</body>
+</html>
